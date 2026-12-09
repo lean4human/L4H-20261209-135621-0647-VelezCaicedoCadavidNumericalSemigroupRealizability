@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-135621-0647-VelezCaicedoCadavidNumericalSemigroupRealizability",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(T\\) be a numerical semigroup, meaning an additive submonoid of \\(\\mathbb{Z}_{\\ge 0}\\) with finite complement. Do there always exist a positive integer \\(M\\) and a nonempty finite set \\(S\\subseteq\\mathbb{Z}_{>0}\\) of jumps with \\(\\max S=M\\) and \\(\\gcd(S)=1\\) such that\n\\[\nT=\\big\\langle\\{M\\}\\cup\\{M-s\\mid s\\in S\\}\\cup\\{M+s\\mid s\\in S\\}\\big\\rangle.\n\\]",
+          "title": "Can every numerical semigroup be realized as a circulant defect semigroup? (Vélez Caicedo–Cadavid)",
+          "value": "The question asks whether every numerical semigroup can occur as the arithmetic invariant recovered from the filtered spectral dimensions of a circulant graph family."
+        },
+        "zh": {
+          "statement": "设 \\(T\\) 是一个数值半群，即 \\(\\mathbb{Z}_{\\ge 0}\\) 中补集有限的加法子幺半群。是否总存在正整数 \\(M\\) 和非空有限跳步集 \\(S\\subseteq\\mathbb{Z}_{>0}\\)，使得 \\(\\max S=M\\)、\\(\\gcd(S)=1\\)，且\n\\[\nT=\\big\\langle\\{M\\}\\cup\\{M-s\\mid s\\in S\\}\\cup\\{M+s\\mid s\\in S\\}\\big\\rangle.\n\\]",
+          "title": "每个数值半群都能实现为循环图的亏量半群吗？（Vélez Caicedo–Cadavid）",
+          "value": "这个问题询问，每个数值半群能否作为某族循环图的滤过谱维数所重建的算术不变量。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Juan Diego Vélez Caicedo",
+          "Carlos A. Cadavid"
+        ],
+        "locator": "arXiv:2611.14316v1, §5, printed p. 17, realizability clause of “Second, it would be useful to characterize intrinsically”. See §1, printed p. 2, and (3.3), printed p. 6, for the jump set and generators.",
+        "path": "README.md",
+        "prior_credit": "Vélez Caicedo and Cadavid introduce the defect semigroup and establish that a jump set of gcd one gives a numerical semigroup. The TrureTuring contributors prove the converse realizability assertion with a variable maximum in NumericalSemigroupRealizability.result.",
+        "revision": "0ef19e5ae3ebcae0cba51226d330c0f399228d53",
+        "sha256": "948fa05b4d1203af87047e18a3868c8c494ab7d25d1c34e6cdd736be7d21bccb"
+      },
+      "state": "preparing",
+      "target_digest": "03e27b221d2bf5bfbcb204cc7a5d1b66db58bd9dec7f84d23ca5d520fad0421c"
+    }
+  }
 }
